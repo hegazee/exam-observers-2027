@@ -1797,7 +1797,7 @@ body {
         <button id="addTeacherBtn" class="btn-success" style="background: #2b6e3c; margin: 0; padding: 8px 12px; font-size: 0.85rem;">➕ إضافة</button>
         <div class="mobile-file-wrap inline">
             <label id="importExcelBtn" for="excelFileInput" class="mobile-file-btn btn-success" style="background: #27ae60; margin: 0; padding: 8px 12px; font-size: 0.85rem; border-radius: 10px; color: white; font-weight: bold; display: inline-flex; align-items: center; justify-content: center;">📊 استيراد</label>
-            <input type="file" id="excelFileInput" class="mobile-file-input">
+            <input type="file" id="excelFileInput" class="mobile-file-input" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,application/octet-stream,text/plain">
         </div>
         <button onclick="openAbsenceManager()" class="btn-warning" style="background: #e67e22; margin: 0; padding: 8px 12px; font-size: 0.85rem;">📋 الغياب</button>
     </div>
@@ -2001,7 +2001,7 @@ body {
                 <p style="color: #555; font-size: 0.85rem; margin-bottom: 15px;">استعادة جميع بيانات البرنامج من ملف Excel تم تصديره مسبقاً</p>
                 <div class="mobile-file-wrap">
                     <label for="importBackupFile" class="mobile-file-btn btn-info" style="background: #2196f3; color: white; text-align: center; padding: 12px; border-radius: 10px; font-weight: bold;">📂 استيراد البيانات</label>
-                    <input type="file" id="importBackupFile" class="mobile-file-input">
+                    <input type="file" id="importBackupFile" class="mobile-file-input" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,application/octet-stream,text/plain">
                 </div>
             </div>
 
@@ -2057,7 +2057,7 @@ body {
                 <p style="color: #555; font-size: 0.85rem; margin-bottom: 15px;">اختيار ملف العمل المحفوظ لاستكمال العمل على هذا الجهاز. سيحل محل البيانات الحالية.</p>
                 <div class="mobile-file-wrap" style="border-radius: 8px;">
                     <label for="portableBackupFile" class="mobile-file-btn" style="background: #673ab7; color: white; border: none; border-radius: 8px; padding: 12px; font-weight: bold; text-align: center;">📤 استعادة ملف العمل</label>
-                    <input type="file" id="portableBackupFile" class="mobile-file-input">
+                    <input type="file" id="portableBackupFile" class="mobile-file-input" accept=".json,application/json,text/plain,application/octet-stream">
                 </div>
             </div>
         </div>
